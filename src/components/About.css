@@ -223,7 +223,13 @@
   .about {
     padding: 4rem 1.5rem;
   }
-  
+  .gallery-badge{
+    top: -80px;
+    right: 15px;
+   height: 30px;
+    font-size: 0.95rem;
+    padding: 0.25rem 0.75rem;
+  }
   .about-title {
     font-size: 2rem;
   }
