@@ -1,0 +1,121 @@
+.vision-mission {
+  padding: 5rem 2rem;
+  background: #ffffff;
+  scroll-margin-top: 80px;
+}
+
+.vision-mission-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.vision-mission-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1F2937;
+  text-align: center;
+  margin-bottom: 0.5rem;
+  transition: transform 0.3s ease;
+}
+
+.vision-mission-title:hover {
+  transform: scale(1.02);
+}
+
+.vision-mission-subtitle {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #F97316;
+  text-align: center;
+  letter-spacing: 3px;
+  margin-bottom: 3rem;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+
+.vision-mission-subtitle:hover {
+  color: #22C55E;
+  transform: translateY(-2px);
+}
+
+.vision-mission-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.vision-card,
+.mission-card {
+  background: #f0fdf4;
+  border-radius: 20px;
+  padding: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  border: 1px solid #22C55E;
+}
+
+.vision-card:hover,
+.mission-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(34, 197, 94, 0.2);
+  background: #ffffff;
+}
+
+.vision-icon,
+.mission-icon {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+  color: #FACC15;
+}
+
+.vision-card-title,
+.mission-card-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1F2937;
+  margin: 0 0 1.5rem 0;
+  transition: color 0.3s ease;
+}
+
+.vision-card-title:hover,
+.mission-card-title:hover {
+  color: #F97316;
+}
+
+.vision-card-description,
+.mission-card-description {
+  font-size: 1rem;
+  color: #4B5563;
+  line-height: 1.6;
+  margin: 0;
+  transition: color 0.3s ease;
+}
+
+.vision-card-description:hover,
+.mission-card-description:hover {
+  color: #1F2937;
+}
+
+@media (max-width: 768px) {
+  .vision-mission-title {
+    font-size: 2rem;
+  }
+  
+  .vision-mission-subtitle {
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+  }
+  
+  .vision-mission-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .vision-card,
+  .mission-card {
+    padding: 2rem;
+  }
+}
